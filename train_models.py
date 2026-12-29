@@ -73,7 +73,9 @@ def build(model, features):
 
 def risk(model, rows):
     """The model's estimate, from 0 to 1, that each row will degrade."""
-    return pd.Series(model.predict_proba(rows)[:, 1], index=rows.index)
+    # The forest adds its trees in a varying order, which changes the 16th decimal. Rounding
+    # keeps a row that sits exactly on the warning limit from flipping between runs.
+    return pd.Series(model.predict_proba(rows)[:, 1].round(9), index=rows.index)
 
 
 def limit_for_false_alarms(risks, label, allowed_rate):
