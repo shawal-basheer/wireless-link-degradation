@@ -43,7 +43,7 @@ Recall gain when the 16 validation days are resampled 400 times (`check_models.p
 |---|---|---|---|
 | Gradient boosting, all features, minus baseline | 4.9 | 7.2 | 9.7 |
 | Gradient boosting, PDR only, minus baseline | 1.9 | 5.0 | 8.7 |
-| Logistic Regression, PDR only, minus baseline | 0.4 | 4.6 | 8.3 |
+| Logistic Regression, PDR only, minus baseline | 0.4 | 4.6 | 8.2 |
 | Logistic Regression, all features, minus baseline | 1.4 | 5.8 | 9.7 |
 | Gradient boosting: all features minus PDR only | 0.2 | 2.1 | 3.9 |
 | Gradient boosting minus Logistic Regression, all features | -1.2 | 1.5 | 4.3 |
