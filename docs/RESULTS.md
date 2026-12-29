@@ -10,7 +10,7 @@ Full tables: `results/baselines_validation.csv` and `results/models_validation.c
 |---|---|---|---|---|---|---|
 | Recent degradation baseline | 44.9% | 38.4% | 0.414 | 3.6% | 283 | |
 | Current PDR baseline | 44.0% | 43.0% | 0.435 | 4.2% | 157 | 0.314 |
-| Logistic Regression, PDR only | 46.5% | 47.5% | 0.470 | 4.2% | 181 | 0.429 |
+| Logistic Regression, PDR only | 46.5% | 47.5% | 0.470 | 4.2% | 181 | 0.428 |
 | Random Forest, PDR only | 46.6% | 47.7% | 0.471 | 4.2% | 178 | 0.459 |
 | Gradient boosting, PDR only | 46.9% | 48.2% | 0.475 | 4.2% | 170 | 0.458 |
 | Logistic Regression, all features | 47.3% | 49.1% | 0.482 | 4.2% | 174 | 0.446 |
